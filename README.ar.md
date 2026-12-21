@@ -152,6 +152,23 @@ python3 scripts/audit_public_release.py
 
 راجع [ROADMAP.md](ROADMAP.md). لا يَعِد المشروع بمواعيد أو أعداد مستقبلية غير مثبتة.
 
+## المساهمون
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/origami3521905038-hash"><img src="https://github.com/origami3521905038-hash.png?size=180" width="120" alt="Chengyu Song"></a><br>
+<b>Chengyu Song · 宋承豫</b><br>
+<sub>المؤلف الرئيس · البيانات · البرمجيات · الصيانة</sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/dsb-xsy"><img src="https://github.com/dsb-xsy.png?size=180" width="120" alt="Shuyang Xu"></a><br>
+<b>Shuyang Xu · 徐舒洋</b><br>
+<sub>المؤلف المشارك · مساهم · مشرف · التقييم المرجعي البشري ومراجعة المعايير</sub>
+</td>
+</tr>
+</table>
+
 ## الاقتباس
 
 ```bibtex

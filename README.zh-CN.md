@@ -153,6 +153,23 @@ python3 scripts/audit_public_release.py
 
 详见 [ROADMAP.md](ROADMAP.md)。路线图不承诺未经证实的时间表或扩题数量。
 
+## 贡献者
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/origami3521905038-hash"><img src="https://github.com/origami3521905038-hash.png?size=180" width="120" alt="宋承豫"></a><br>
+<b>宋承豫 · Chengyu Song</b><br>
+<sub>第一作者 · 数据集 · 软件 · 维护</sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/dsb-xsy"><img src="https://github.com/dsb-xsy.png?size=180" width="120" alt="徐舒洋"></a><br>
+<b>徐舒洋 · Shuyang Xu</b><br>
+<sub>第二作者 · 核心贡献者 · 维护者 · 人工参照评分与规则复核</sub>
+</td>
+</tr>
+</table>
+
 ## 引用
 
 ```bibtex

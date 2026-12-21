@@ -2,6 +2,13 @@
 
 All notable project changes are documented here. The project follows semantic versioning for the public dataset and documentation.
 
+## [Unreleased]
+
+### Changed
+
+- display both co-authors as named contributors in the English, Chinese, and Arabic READMEs;
+- attribute Shuyang Xu (`dsb-xsy`) in the repository’s GitHub contributor history without changing Seed-35 data or release assets.
+
 ## [0.1.0] — 2026-12-21 — Seed-35
 
 ### Added

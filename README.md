@@ -156,6 +156,23 @@ The release does **not** contain API credentials, request logs, judge identity m
 
 See [ROADMAP.md](ROADMAP.md). Dates and numerical growth targets are intentionally not promised.
 
+## Contributors
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/origami3521905038-hash"><img src="https://github.com/origami3521905038-hash.png?size=180" width="120" alt="Chengyu Song"></a><br>
+<b>Chengyu Song · 宋承豫</b><br>
+<sub>Lead author · dataset · software · maintenance</sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/dsb-xsy"><img src="https://github.com/dsb-xsy.png?size=180" width="120" alt="Shuyang Xu"></a><br>
+<b>Shuyang Xu · 徐舒洋</b><br>
+<sub>Co-author · contributor · maintainer · human-reference scoring and rubric review</sub>
+</td>
+</tr>
+</table>
+
 ## Citation
 
 ```bibtex
