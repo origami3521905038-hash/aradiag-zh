@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "warning": "Historical experiment labels, not current model rankings or product endorsements.",
+  "model_entries": 9,
+  "families": 8,
+  "configurations": 26,
+  "items": [
+    {
+      "config_id": "M01_high",
+      "model_id": "M01",
+      "requested_model_id_recorded": "hy4",
+      "family_id": "hy",
+      "tier_id": "high",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M01_no_think",
+      "model_id": "M01",
+      "requested_model_id_recorded": "hy4",
+      "family_id": "hy",
+      "tier_id": "no_think",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M02_disabled",
+      "model_id": "M02",
+      "requested_model_id_recorded": "mimo-v2.6-pro",
+      "family_id": "mimo",
+      "tier_id": "disabled",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M02_enabled",
+      "model_id": "M02",
+      "requested_model_id_recorded": "mimo-v2.6-pro",
+      "family_id": "mimo",
+      "tier_id": "enabled",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M03_disabled",
+      "model_id": "M03",
+      "requested_model_id_recorded": "mimo-v2.6-flash",
+      "family_id": "mimo",
+      "tier_id": "disabled",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M03_enabled",
+      "model_id": "M03",
+      "requested_model_id_recorded": "mimo-v2.6-flash",
+      "family_id": "mimo",
+      "tier_id": "enabled",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M04_high",
+      "model_id": "M04",
+      "requested_model_id_recorded": "kimi-k3.1-pro-highspeed",
+      "family_id": "kimi",
+      "tier_id": "high",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M04_low",
+      "model_id": "M04",
+      "requested_model_id_recorded": "kimi-k3.1-pro-highspeed",
+      "family_id": "kimi",
+      "tier_id": "low",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M04_max",
+      "model_id": "M04",
+      "requested_model_id_recorded": "kimi-k3.1-pro-highspeed",
+      "family_id": "kimi",
+      "tier_id": "max",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M05_high",
+      "model_id": "M05",
+      "requested_model_id_recorded": "glm-5.3-flash",
+      "family_id": "glm",
+      "tier_id": "high",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M05_low",
+      "model_id": "M05",
+      "requested_model_id_recorded": "glm-5.3-flash",
+      "family_id": "glm",
+      "tier_id": "low",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M05_max",
+      "model_id": "M05",
+      "requested_model_id_recorded": "glm-5.3-flash",
+      "family_id": "glm",
+      "tier_id": "max",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M06_high",
+      "model_id": "M06",
+      "requested_model_id_recorded": "minimax-m3.1-flash",
+      "family_id": "minimax",
+      "tier_id": "high",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M06_low",
+      "model_id": "M06",
+      "requested_model_id_recorded": "minimax-m3.1-flash",
+      "family_id": "minimax",
+      "tier_id": "low",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M06_max",
+      "model_id": "M06",
+      "requested_model_id_recorded": "minimax-m3.1-flash",
+      "family_id": "minimax",
+      "tier_id": "max",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M06_medium",
+      "model_id": "M06",
+      "requested_model_id_recorded": "minimax-m3.1-flash",
+      "family_id": "minimax",
+      "tier_id": "medium",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M06_xhigh",
+      "model_id": "M06",
+      "requested_model_id_recorded": "minimax-m3.1-flash",
+      "family_id": "minimax",
+      "tier_id": "xhigh",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M07_default",
+      "model_id": "M07",
+      "requested_model_id_recorded": "step-5-preview",
+      "family_id": "step",
+      "tier_id": "default",
+      "provider_label_recorded": "腾讯云 TokenHub 广州",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M08_disabled",
+      "model_id": "M08",
+      "requested_model_id_recorded": "deepseek-flash",
+      "family_id": "deepseek",
+      "tier_id": "disabled",
+      "provider_label_recorded": "DeepSeek 官方",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M08_high",
+      "model_id": "M08",
+      "requested_model_id_recorded": "deepseek-flash",
+      "family_id": "deepseek",
+      "tier_id": "high",
+      "provider_label_recorded": "DeepSeek 官方",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M08_low",
+      "model_id": "M08",
+      "requested_model_id_recorded": "deepseek-flash",
+      "family_id": "deepseek",
+      "tier_id": "low",
+      "provider_label_recorded": "DeepSeek 官方",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M08_max",
+      "model_id": "M08",
+      "requested_model_id_recorded": "deepseek-flash",
+      "family_id": "deepseek",
+      "tier_id": "max",
+      "provider_label_recorded": "DeepSeek 官方",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M09_disabled",
+      "model_id": "M09",
+      "requested_model_id_recorded": "doubao-seed-2-0-lite-260428",
+      "family_id": "doubao",
+      "tier_id": "disabled",
+      "provider_label_recorded": "火山方舟按量 API",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M09_high",
+      "model_id": "M09",
+      "requested_model_id_recorded": "doubao-seed-2-0-lite-260428",
+      "family_id": "doubao",
+      "tier_id": "high",
+      "provider_label_recorded": "火山方舟按量 API",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M09_low",
+      "model_id": "M09",
+      "requested_model_id_recorded": "doubao-seed-2-0-lite-260428",
+      "family_id": "doubao",
+      "tier_id": "low",
+      "provider_label_recorded": "火山方舟按量 API",
+      "historical_test_period": "2026-11"
+    },
+    {
+      "config_id": "M09_medium",
+      "model_id": "M09",
+      "requested_model_id_recorded": "doubao-seed-2-0-lite-260428",
+      "family_id": "doubao",
+      "tier_id": "medium",
+      "provider_label_recorded": "火山方舟按量 API",
+      "historical_test_period": "2026-11"
+    }
+  ]
+}

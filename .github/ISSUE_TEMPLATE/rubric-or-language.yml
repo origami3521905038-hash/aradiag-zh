@@ -1,0 +1,48 @@
+name: Arabic language, rubric, or reference
+description: Propose a linguistic correction or clarify scoring scope.
+title: "[language] "
+labels: [arabic, rubric, triage]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Item ID
+      placeholder: EXT-02
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Type
+      options:
+        - Prompt wording
+        - Reference answer
+        - Rubric criterion or weight
+        - Legitimate variant or acceptability
+        - Translation of documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Linguistic claim and evidence
+      description: Distinguish obligatory norm, attested variation, pedagogical choice, and uncertainty.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Expected version impact
+      description: Which responses, criteria, or reports would need re-review in a new version?
+    validations:
+      required: true
+  - type: checkboxes
+    id: integrity
+    attributes:
+      label: Research integrity
+      options:
+        - label: I understand Seed-35 will not be edited in place.
+          required: true
+        - label: I did not use model agreement alone as evidence of grammatical acceptability.
+          required: true

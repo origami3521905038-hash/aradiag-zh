@@ -1,0 +1,35 @@
+{
+  "dataset_name": "AraDiag-Zh",
+  "release_name": "Seed-35",
+  "version": "0.1.0",
+  "release_tag": "v0.1.0",
+  "release_date": "2026-12-21",
+  "title": "AraDiag-Zh: Diagnostic Evaluation of LLM Answers to Chinese-Context Arabic-Learning Tasks",
+  "authors": [
+    {
+      "name": "Chengyu Song",
+      "name_zh": "宋承豫",
+      "github": "origami3521905038-hash"
+    },
+    {
+      "name": "Shuyang Xu",
+      "name_zh": "徐舒洋",
+      "github": "dsb-xsy"
+    }
+  ],
+  "affiliation": {
+    "name_en": "Shanghai International Studies University",
+    "name_zh": "上海外国语大学",
+    "name_ar": "جامعة شنغهاي للدراسات الدولية"
+  },
+  "canonical_prompt_version": "v3_20261108_nolabel",
+  "legacy_labeled_prompt_version": "v3_20261107",
+  "response_corpus_composition": {
+    "delabeled_reruns": 260,
+    "other_formal_responses": 649
+  },
+  "positions": {
+    "seed35_is_first_release_not_project_ceiling": true,
+    "future_releases_may_add_items_judges_and_methods": true
+  }
+}

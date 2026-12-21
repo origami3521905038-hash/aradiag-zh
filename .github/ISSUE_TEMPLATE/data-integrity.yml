@@ -1,0 +1,47 @@
+name: Data integrity or provenance
+description: Report a count, join, hash, encoding, schema, or provenance problem.
+title: "[data] "
+labels: [data, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets, personal contact data, or confidential material.
+        For a potential disclosure, use the private route in SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Release version
+      placeholder: v0.1.0 — Seed-35
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: File and record ID
+      placeholder: data/responses.jsonl — M01_high__GR-01
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: State the observed value or failure without pasting a large file.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen?
+      description: Include an independent calculation or source when possible.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I ran python3 scripts/validate_release.py.
+          required: true
+        - label: This report contains no secret or private personal data.
+          required: true

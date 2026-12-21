@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/origami3521905038-hash/aradiag-zh/releases/v0.1.0-seed35/schemas/manifest.schema.json",
+  "title": "AraDiag-Zh Seed-35 release manifest",
+  "type": "object",
+  "required": ["release", "version", "release_date", "scientific_status", "counts", "files", "rights"],
+  "properties": {
+    "release": { "const": "Seed-35" },
+    "version": { "const": "0.1.0" },
+    "release_date": { "const": "2026-12-21" },
+    "scientific_status": { "type": "string" },
+    "counts": {
+      "type": "object",
+      "required": [
+        "tasks",
+        "categories",
+        "configurations",
+        "responses",
+        "strict_scores",
+        "pending"
+      ]
+    },
+    "files": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "rights": {
+      "type": "object",
+      "required": ["data_and_docs", "code"]
+    }
+  }
+}

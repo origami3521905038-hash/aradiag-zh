@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800" role="img" aria-labelledby="title desc">
+  <title id="title">AraDiag-Zh — diagnostic Arabic-learning evaluation beyond the leaderboard</title>
+  <desc id="desc">Editorial launch visual with the original folded diagnostic star and counts for 35 tasks, 909 responses, 880 derived scores, and three working languages.</desc>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#B9D4CF" stroke-width="1" opacity=".09"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feColorMatrix in="blur" values="0 0 0 0 0.05 0 0 0 0 0.65 0 0 0 0 0.62 0 0 0 .34 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="800" fill="#071A21"/>
+  <rect width="1600" height="800" fill="url(#grid)"/>
+  <circle cx="1320" cy="374" r="340" fill="#0E7C7B" opacity=".08"/>
+  <circle cx="1320" cy="374" r="252" fill="none" stroke="#6FD3C7" stroke-width="2" opacity=".22"/>
+  <circle cx="1320" cy="374" r="320" fill="none" stroke="#F2B544" stroke-width="1.5" opacity=".17" stroke-dasharray="5 15"/>
+
+  <g fill="none" stroke="#6FD3C7" stroke-width="3" opacity=".35">
+    <path d="M1120 112v42M1099 133h42"/>
+    <path d="M1492 652v30M1477 667h30"/>
+  </g>
+  <g fill="#F2B544">
+    <circle cx="1092" cy="642" r="5"/>
+    <circle cx="1516" cy="126" r="4"/>
+  </g>
+
+  <g transform="translate(1078 134) scale(1.32)" filter="url(#glow)">
+    <polygon points="250,20 290.2,153 412.6,87.4 347,209.8 480,250 347,290.2 412.6,412.6 290.2,347 250,480 209.8,347 87.4,412.6 153,290.2 20,250 153,209.8 87.4,87.4 209.8,153" fill="#0E7C7B"/>
+    <polygon points="250,20 290.2,153 250,250 209.8,153" fill="#F2B544"/>
+    <polygon points="480,250 347,290.2 250,250 347,209.8" fill="#F2B544"/>
+    <polygon points="250,480 209.8,347 250,250 290.2,347" fill="#F2B544"/>
+    <polygon points="20,250 153,209.8 250,250 153,290.2" fill="#F2B544"/>
+    <polygon points="412.6,87.4 347,209.8 250,250 290.2,153" fill="#6FD3C7" opacity=".78"/>
+    <polygon points="412.6,412.6 290.2,347 250,250 347,290.2" fill="#6FD3C7" opacity=".78"/>
+    <polygon points="87.4,412.6 153,290.2 250,250 209.8,347" fill="#6FD3C7" opacity=".78"/>
+    <polygon points="87.4,87.4 209.8,153 250,250 153,209.8" fill="#6FD3C7" opacity=".78"/>
+    <rect x="194" y="194" width="112" height="112" rx="24" transform="rotate(45 250 250)" fill="#071A21"/>
+    <circle cx="250" cy="250" r="29" fill="#F6F0E4"/>
+    <path d="M250 229v42M229 250h42" stroke="#071A21" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <text x="92" y="110" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="21" font-weight="700" letter-spacing="4" fill="#6FD3C7">OPEN RESEARCH BENCHMARK · SEED-35</text>
+  <text x="88" y="260" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="112" font-weight="800" letter-spacing="-5" fill="#F6F0E4">AraDiag<tspan fill="#F2B544">-Zh</tspan></text>
+  <text x="94" y="340" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="34" font-weight="500" fill="#D7E8E4">Arabic learning, diagnosed beyond the leaderboard.</text>
+  <text x="94" y="406" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#F6F0E4">DIAGNOSIS</text>
+  <text x="302" y="406" font-family="Hiragino Sans GB, PingFang SC, sans-serif" font-size="26" font-weight="600" fill="#F6F0E4">诊断</text>
+  <text x="512" y="406" font-family="Geeza Pro, Noto Sans Arabic, sans-serif" font-size="30" direction="rtl" text-anchor="end" fill="#F6F0E4">تشخيص</text>
+
+  <line x1="94" y1="486" x2="1030" y2="486" stroke="#6FD3C7" stroke-width="1.5" opacity=".35"/>
+  <g font-family="Avenir Next, Helvetica Neue, sans-serif">
+    <g transform="translate(94 552)">
+      <text y="0" font-size="57" font-weight="800" fill="#F6F0E4">35</text>
+      <text y="36" font-size="15" font-weight="700" letter-spacing="2" fill="#6FD3C7">FROZEN TASKS</text>
+    </g>
+    <g transform="translate(330 552)">
+      <text y="0" font-size="57" font-weight="800" fill="#F6F0E4">909</text>
+      <text y="36" font-size="15" font-weight="700" letter-spacing="2" fill="#6FD3C7">RESPONSES</text>
+    </g>
+    <g transform="translate(594 552)">
+      <text y="0" font-size="57" font-weight="800" fill="#F6F0E4">880</text>
+      <text y="36" font-size="15" font-weight="700" letter-spacing="2" fill="#6FD3C7">DERIVED SCORES</text>
+    </g>
+    <g transform="translate(862 552)">
+      <text y="0" font-size="57" font-weight="800" fill="#F6F0E4">3</text>
+      <text y="36" font-size="15" font-weight="700" letter-spacing="2" fill="#6FD3C7">WORKING LANGUAGES</text>
+    </g>
+  </g>
+  <text x="94" y="710" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="17" fill="#9EBAB5">A diagnostic seed release for Arabic–Chinese–AI evaluation · Public data audited before release</text>
+  <rect x="0" y="788" width="1600" height="12" fill="#F2B544"/>
+</svg>

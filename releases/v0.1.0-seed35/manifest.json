@@ -1,0 +1,47 @@
+{
+  "release": "Seed-35",
+  "version": "0.1.0",
+  "release_date": "2026-12-21",
+  "scientific_status": "Frozen exploratory diagnostic release; scores are derived machine judgments, not gold labels or a live leaderboard.",
+  "counts": {
+    "tasks": 35,
+    "categories": 7,
+    "model_entries": 9,
+    "model_families": 8,
+    "configurations": 26,
+    "responses": 909,
+    "strict_scores": 880,
+    "pending": 29,
+    "raw_points": 41
+  },
+  "files": [
+    "README.md",
+    "data/questions.jsonl",
+    "data/reference_answers.jsonl",
+    "data/rubrics.jsonl",
+    "data/responses.jsonl",
+    "data/scores.jsonl",
+    "data/model_configs.json",
+    "data/questions_labeled_legacy.jsonl",
+    "data/prefix_removals.json",
+    "data/summary.json",
+    "data/metadata.json",
+    "rubric/source/basic_29_main_points.jsonl",
+    "rubric/source/point_applicability_audit.json",
+    "rubric/source/transcription_positions.json",
+    "rubric/source/ext04_required_points.json",
+    "rubric/source/scoring_guide.md",
+    "rubric/source/03_原181点逐点评分适用性核查.md",
+    "schemas/question.schema.json",
+    "schemas/reference-answer.schema.json",
+    "schemas/response.schema.json",
+    "schemas/score.schema.json",
+    "schemas/manifest.schema.json",
+    "audit/public_release_audit.json",
+    "checksums/SHA256SUMS"
+  ],
+  "rights": {
+    "data_and_docs": "CC-BY-4.0",
+    "code": "Apache-2.0"
+  }
+}

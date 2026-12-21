@@ -1,0 +1,31 @@
+name: Research extension proposal
+description: Propose a reliability, valid-variant, adaptive, or new-item study.
+title: "[research] "
+labels: [research, triage]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Design and controls
+      description: Include reference, judge, sampling, and missing-judgment plan.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Relationship to Seed-35
+      description: Explain what remains frozen and what belongs in a new version.
+    validations:
+      required: true
+  - type: textarea
+    id: ethics
+    attributes:
+      label: Rights, privacy, and release boundary
+    validations:
+      required: true

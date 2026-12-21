@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite this versioned dataset and evaluation release. A later archival DOI may be added without changing its scientific content."
+type: dataset
+title: "AraDiag-Zh: A Diagnostic Benchmark for Evaluating LLMs in Chinese-Context Arabic Learning"
+abstract: >-
+  Seed-35 is an exploratory diagnostic benchmark of 35 Arabic-learning tasks,
+  frozen reference answers and rubrics, 909 complete historical responses from
+  26 model-tier configurations, and 880 strictly synthesized machine-derived
+  item scores. Documentation is provided in English, Simplified Chinese, and
+  Arabic. Scores are research observations rather than gold labels or a current
+  leaderboard.
+authors:
+  - family-names: Song
+    given-names: Chengyu
+    alias: origami3521905038-hash
+    affiliation: "Shanghai International Studies University"
+  - family-names: Xu
+    given-names: Shuyang
+    alias: dsb-xsy
+    affiliation: "Shanghai International Studies University"
+version: "0.1.0"
+date-released: "2026-12-21"
+license: CC-BY-4.0
+repository-code: "https://github.com/origami3521905038-hash/aradiag-zh"
+url: "https://github.com/origami3521905038-hash/aradiag-zh"
+keywords:
+  - Arabic learning
+  - large language models
+  - benchmark
+  - diagnostic evaluation
+  - LLM-as-a-judge
+  - Chinese context
+  - open research

@@ -1,0 +1,46 @@
+[
+  {
+    "point_id": "EXT04-P01",
+    "criterion": "结句为名词句"
+  },
+  {
+    "point_id": "EXT04-P02",
+    "criterion": "结句为疑问句"
+  },
+  {
+    "point_id": "EXT04-P03",
+    "criterion": "结句为命令式动词句"
+  },
+  {
+    "point_id": "EXT04-P04",
+    "criterion": "结句为禁戒式动词句"
+  },
+  {
+    "point_id": "EXT04-P05",
+    "criterion": "结句前以ما否定的动词句"
+  },
+  {
+    "point_id": "EXT04-P06",
+    "criterion": "结句前以لن否定的动词句"
+  },
+  {
+    "point_id": "EXT04-P07",
+    "criterion": "结句句首有قد"
+  },
+  {
+    "point_id": "EXT04-P08",
+    "criterion": "结句句首有سوف"
+  },
+  {
+    "point_id": "EXT04-P09",
+    "criterion": "结句句首有س"
+  },
+  {
+    "point_id": "EXT04-P10",
+    "criterion": "结句句首有إنَّ"
+  },
+  {
+    "point_id": "EXT04-P11",
+    "criterion": "结句为无变化动词的动词句，如ليس"
+  }
+]

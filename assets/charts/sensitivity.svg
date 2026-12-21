@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+<title id="title">Missing-score sensitivity for the full response corpus</title>
+<desc id="desc">Four different handling assumptions produce global weighted scores between 84.82 and 85.99 percent. These are sensitivity scenarios, not confidence intervals.</desc>
+<rect width="1200" height="610" fill="#FAF7F0"/>
+<text x="54" y="60" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="29" fill="#17343D" font-weight="700">Sensitivity is visible, but it is not a confidence interval</text>
+<text x="54" y="90" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="16" fill="#587078" >Global weighted score under four missing-judgment treatments. The horizontal axis is truncated at 80% and is explicitly labelled.</text>
+<line x1="390.0" y1="116" x2="390.0" y2="510" stroke="#D9E0DD" stroke-width="1"/>
+<text x="390.0" y="538" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="14" fill="#587078" text-anchor="middle">80%</text>
+<line x1="520.0" y1="116" x2="520.0" y2="510" stroke="#D9E0DD" stroke-width="1"/>
+<text x="520.0" y="538" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="14" fill="#587078" text-anchor="middle">82%</text>
+<line x1="650.0" y1="116" x2="650.0" y2="510" stroke="#D9E0DD" stroke-width="1"/>
+<text x="650.0" y="538" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="14" fill="#587078" text-anchor="middle">84%</text>
+<line x1="780.0" y1="116" x2="780.0" y2="510" stroke="#D9E0DD" stroke-width="1"/>
+<text x="780.0" y="538" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="14" fill="#587078" text-anchor="middle">86%</text>
+<line x1="910.0" y1="116" x2="910.0" y2="510" stroke="#D9E0DD" stroke-width="1"/>
+<text x="910.0" y="538" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="14" fill="#587078" text-anchor="middle">88%</text>
+<line x1="1040.0" y1="116" x2="1040.0" y2="510" stroke="#D9E0DD" stroke-width="1"/>
+<text x="1040.0" y="538" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="14" fill="#587078" text-anchor="middle">90%</text>
+<text x="372" y="169" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" text-anchor="end" font-weight="600">A · missing votes at worst allowed value</text>
+<rect x="390" y="140" width="650" height="46" rx="8" fill="#E8EFEC"/>
+<rect x="390" y="140" width="313.6" height="46" rx="8" fill="#0072B2"/>
+<text x="717.5962699999998" y="169" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" font-weight="700">84.82%</text>
+<text x="372" y="249" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" text-anchor="end" font-weight="600">B · missing votes at best allowed value</text>
+<rect x="390" y="220" width="650" height="46" rx="8" fill="#E8EFEC"/>
+<rect x="390" y="220" width="389.3" height="46" rx="8" fill="#0072B2"/>
+<text x="793.3180849999999" y="249" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" font-weight="700">85.99%</text>
+<text x="372" y="329" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" text-anchor="end" font-weight="600">C · keep only available votes</text>
+<rect x="390" y="300" width="650" height="46" rx="8" fill="#E8EFEC"/>
+<rect x="390" y="300" width="341.2" height="46" rx="8" fill="#8A9A9E"/>
+<text x="745.1593249999999" y="329" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" font-weight="700">85.25%</text>
+<text x="372" y="409" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" text-anchor="end" font-weight="600">D · merge one Grok vote, then relax</text>
+<rect x="390" y="380" width="650" height="46" rx="8" fill="#E8EFEC"/>
+<rect x="390" y="380" width="335.8" height="46" rx="8" fill="#8A9A9E"/>
+<text x="739.7730350000002" y="409" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="15" fill="#17343D" font-weight="700">85.17%</text>
+<text x="54" y="584" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="14" fill="#587078" >A–B spread: 1.16 percentage points. A/B fill missing votes; C changes synthesis; D also changes the denominator. Do not rank these as evidence quality.</text>
+</svg>

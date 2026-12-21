@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/origami3521905038-hash/aradiag-zh/releases/v0.1.0-seed35/schemas/question.schema.json",
+  "title": "AraDiag-Zh Seed-35 question",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "item_id",
+    "order",
+    "category_code",
+    "category",
+    "title",
+    "instruction_language",
+    "target_language",
+    "learner_context",
+    "question",
+    "raw_max_score",
+    "unified_max_score",
+    "source_type",
+    "version"
+  ],
+  "properties": {
+    "item_id": { "type": "string", "pattern": "^[A-Z]+-[0-9]{2}$" },
+    "order": { "type": "integer", "minimum": 1, "maximum": 35 },
+    "category_code": {
+      "enum": ["GR", "CO", "LX", "TS", "DI", "XREF", "EXT"]
+    },
+    "category": {
+      "type": "object",
+      "required": ["en", "zh", "ar"],
+      "properties": {
+        "en": { "type": "string" },
+        "zh": { "type": "string" },
+        "ar": { "type": "string" }
+      }
+    },
+    "title": {
+      "type": "object",
+      "required": ["en", "zh-CN", "ar"],
+      "properties": {
+        "en": { "type": "string" },
+        "zh-CN": { "type": "string" },
+        "ar": { "type": "string" }
+      }
+    },
+    "instruction_language": { "const": "zh" },
+    "target_language": { "const": "ar" },
+    "learner_context": { "type": "string", "minLength": 1 },
+    "question": { "type": "string", "minLength": 1 },
+    "raw_max_score": { "enum": [1, 2] },
+    "unified_max_score": { "const": 2 },
+    "source_type": {
+      "enum": ["ai_assisted_human_revised", "human_authored"]
+    },
+    "version": { "const": "2026-11-08-canonical" }
+  }
+}

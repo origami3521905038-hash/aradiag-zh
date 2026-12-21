@@ -1,0 +1,23 @@
+name: validate-release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate dataset structure and checksums
+        run: python3 scripts/validate_release.py
+      - name: Run public-disclosure audit
+        run: python3 scripts/audit_public_release.py

@@ -1,0 +1,36 @@
+{
+  "title": "AraDiag-Zh: A Diagnostic Benchmark for Evaluating LLMs in Chinese-Context Arabic Learning",
+  "description": "<p>Seed-35 is an exploratory diagnostic release containing 35 frozen Arabic-learning tasks, reference answers, task-specific rubrics, 909 complete historical responses from 26 model-tier configurations, and 880 strictly synthesized machine-derived item scores. Pending judgments remain explicit. Documentation and metadata are trilingual; the frozen task prompts preserve their original Chinese instructional context and Arabic examples. The release is not a live model leaderboard or a human gold-label corpus.</p>",
+  "publication_date": "2026-12-21",
+  "creators": [
+    {
+      "name": "Song, Chengyu",
+      "affiliation": "Shanghai International Studies University"
+    },
+    {
+      "name": "Xu, Shuyang",
+      "affiliation": "Shanghai International Studies University"
+    }
+  ],
+  "keywords": [
+    "Arabic learning",
+    "large language models",
+    "diagnostic benchmark",
+    "LLM-as-a-judge",
+    "Chinese context",
+    "open research"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "dataset",
+  "version": "0.1.0",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/origami3521905038-hash/aradiag-zh",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "The repository also identifies the Apache-2.0 license for scripts and workflows. Code license: Apache-2.0. Data and documentation license: CC-BY-4.0."
+}

@@ -1,0 +1,30 @@
+AraDiag-Zh
+Copyright (c) 2026 Chengyu Song (宋承豫) and Shuyang Xu (徐舒洋)
+
+Scope and attribution
+
+1. Unless a file carries a different notice, the dataset, documentation,
+   charts, and original visual identity are licensed under the Creative
+   Commons Attribution 4.0 International license. The legal text is in
+   LICENSES/CC-BY-4.0.txt and also serves as the repository-level LICENSE.
+
+2. Scripts, workflow definitions, and executable code are licensed under
+   the Apache License, Version 2.0. The legal text is in
+   LICENSES/Apache-2.0.txt.
+
+3. The project name and original folded-star visual mark identify this
+   research project. Reuse of the licensed data does not imply endorsement
+   or certification by the authors or Shanghai International Studies
+   University.
+
+4. Model-generated response text is retained as research evidence. Its
+   inclusion does not mean the authors or any model provider endorse its
+   linguistic claims. Model and provider labels are historical provenance,
+   not trademarks claimed by this project.
+
+5. EXT-01 includes a widely circulated short Arabic proverb. No third-party
+   textbook scan, typesetting, lesson apparatus, or extended lesson
+   commentary is redistributed. See docs/ETHICS_AND_RIGHTS.md.
+
+6. Seed-35 scores are derived machine judgments. Users must preserve the
+   pending/null distinction and cite the versioned release.

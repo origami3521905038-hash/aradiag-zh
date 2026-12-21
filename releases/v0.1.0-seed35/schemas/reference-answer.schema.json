@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/origami3521905038-hash/aradiag-zh/releases/v0.1.0-seed35/schemas/reference-answer.schema.json",
+  "title": "AraDiag-Zh Seed-35 reference answer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "reference_answer_id",
+    "item_id",
+    "reference_answer",
+    "language",
+    "status",
+    "known_caveat"
+  ],
+  "properties": {
+    "reference_answer_id": { "type": "string", "pattern": "^REF-[A-Z]+-[0-9]{2}$" },
+    "item_id": { "type": "string", "pattern": "^[A-Z]+-[0-9]{2}$" },
+    "reference_answer": { "type": "string", "minLength": 1 },
+    "language": { "const": "zh-ar" },
+    "status": { "const": "frozen_original_reference" },
+    "known_caveat": { "type": ["string", "null"] }
+  }
+}

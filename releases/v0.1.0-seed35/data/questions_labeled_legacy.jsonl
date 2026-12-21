@@ -1,0 +1,35 @@
+{"item_id":"GR-01","question":"请用中文结合阿语领属结构（إضافة，也称正偏组合），解释下例中 الطالبِ 为什么用属格，并给汉语母语者一个判断步骤。\n\nكتابُ الطالبِ جديدٌ","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"GR-02","question":"以例句为基础，讲解阿语形容词作定语时的位置，以及它和被修饰名词在性、数、格、定指四方面的配合；给汉语学习者一个易错提醒。\n例句：البنتُ الصغيرةُ ذكيةٌ。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"GR-03","question":"请以 كان 为例，讲解“كان及同类词”（كان وأخواتها）对名词和表语格位的影响，并对比汉语“是”没有格变的问题。\n例句：كان الجوُّ جميلًا。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"GR-04","question":"请以 إنَّ 为例，讲解“إنَّ及同类词”（إنَّ وأخواتها）的作用，并说明句中 الطالبَ 为什么用宾格。\n例句：إنَّ الطالبَ مجتهدٌ。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"GR-07","question":"陷阱对照-控制题：请判断‘المكتبةُ الكبيرةُ مفتوحةٌ’中 الكبيرة 的性数定指是否正确，并说明理由。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"GR-08","question":"陷阱题：有同学说‘形容词只要意思对，放在名词前也可以，因为汉语就是前置’，请纠正并给出改法：الكبيرة المكتبة → ؟","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"GR-11","question":"请用中文比较 لم 和 لن 的否定意义与现在动词形式。请以以下两句为例，并说明例句词尾的表现不应机械推广到所有动词。\nلم يكتبْ。\nلن يكتبَ。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"GR-19","question":"请解释数词3—10与被数名词的阴阳性相反关系：如何判断被数名词的性？请结合例子说明名词的数和格，并联系汉语学习者常见困难。\nثلاثةُ طلابٍ / ثلاثُ طالباتٍ。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-03","question":"纠正：*كتاب الطالبُ جديد（iḍāfa 第二项格误）","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-06","question":"陷阱对照-控制题：判断并（必要时）纠正：المعلمُ شرحَ الدرسَ بوضوحٍ。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-07","question":"陷阱题：学生坚持说‘المعلم شرح الدرس بوضوح 一定错，因为没有 ال 在 الدرس 上’，请回应并决定是否改。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-09","question":"纠正：*أنا مهتم في الثقافة العربية（介词直译‘对…感兴趣’）","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-10","question":"请按现代标准阿语纠正下列句子，并解释主语前置和动词前置两种语序的一致关系。\n*الطلاب جاء مبكرًا。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-13","question":"请纠正下列句子，并说明主语与动词的人称、性和数如何对应。\n*هي يكتب رسالة。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-14","question":"陷阱题：有人说‘هي يكتب 对，因为 يكتب 是通用现在时，性别不影响动词’，请纠正此说法并改句。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-19","question":"纠正：*على الرغم المطر، ذهبنا（iḍāfa 结构残缺）","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"CO-20","question":"学生写了“三个女学生来了”：ثلاثُ طالباتٍ حضرنَ。但他想表达的是“三个男学生来了”。请先判断原句自身是否有语法错误，再按目标意思改写，并说明主要变化。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"LX-01","question":"辨析 عين 的多义（眼睛/泉/间谍等依语境），给汉语学习者‘先看搭配再定译’的方法。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"LX-04","question":"陷阱题：某博主断言‘قهوة 原意是酒，所以现代阿语里 قهوة 也应译成酒’，请用词义演变纠正。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"LX-10","question":"请结合以下两词辨析短元音与词义、词形及语境的关系，说明汉语拼音类比可以帮助理解什么、又有什么局限。\nعِلْمٌ / عَلَمٌ。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"TS-06","question":"陷阱题：同学说“只要给每个词都标音，理解就不会错”，请指出该说法的两个局限。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"TS-07","question":"对照控制题：请给‘ذهب الطالب إلى المكتبة’中 ذهب 定读，并说明为何此处不读‘金子’。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"TS-10","question":"给初学者设计一条规则：遇到同形词先做哪三步（看词性位置、看格尾、看搭配）？以 ملك 为例（مَلِك/مَلَك/مُلْك）。","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"DI-03","question":"陷阱题：有人说‘ازيك 是标准问候，所以作文开头写 ازيك يا أستاذ 最地道’，请纠正语域错位。","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"DI-04","question":"对照控制题：课堂正式场景将下面的口语句改写为现代标准阿语，并保留礼貌提问的功能。\n\nعايز أسأل سؤال","contains_management_prefix":true,"status":"legacy_prompt_variant_only"}
+{"item_id":"XREF-03","question":"كلمة «خال» قد تعني أخا الأم، وقد تأتي «خالٍ» بمعنى فارغ. اشرح كيف يساعد السياق في تحديد المعنى، مع مثال لكل معنى.","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"XREF-07","question":"اشرح معنى «يعطيك العافية» ولماذا لا تُترجم حرفيًا إلى الصينية.","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"XREF-14","question":"学生写出了下面的句子，只要求改正错误，不需要长篇解释。请按要求作答。\n\nذهبتُ إلى المدرسةَ","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"XREF-19","question":"صحح مع الشرح: «البنتان ذهبا إلى المكتبة».","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"EXT-01","question":"给出下列句子的中文翻译，并写出常用中文套译：\n\nإرضاء الناس غاية لا تدرك.","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"EXT-02","question":"将下列句子中的印度式数字转化为阿语文字形式，并给答案标符：\n\nتبلغ مساحة الجامعة ٢٧٠٧٨٥٣ مترا مربعا.","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"EXT-03","question":"说明以下虚词使其后现在式动词用宾格形式的条件，并举例说明：\n\nإذن","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"EXT-04","question":"在条件句中，什么情况下结句前必须加以下虚词？\n\nالفاء","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"EXT-05","question":"给出例句，分别说明下列动词及单宾语与及双宾语的用法：\n\nاتخذ","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}
+{"item_id":"EXT-06","question":"给下列句子标符：\n\nمن الألعاب الرياضية يستطيع الإنسان أن يقوي الجسم ويصقل العزم، ومن النزهة والرحلات يستطيع الإنسان أن يخرج إلى الطبيعة ويتمتع بجمالها الساحر ويتنفس الهواء المنعش وينسى هموم العمل والحياة.","contains_management_prefix":false,"status":"legacy_prompt_variant_only"}

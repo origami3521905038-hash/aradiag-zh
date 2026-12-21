@@ -1,0 +1,120 @@
+{
+  "audit_schema_version": "1.0",
+  "audit_date": "2026-12-21",
+  "auditor": "scripts/audit_public_release.py (independent post-staging scan)",
+  "scope": {
+    "root": "repository-root",
+    "files_scanned": 66,
+    "utf8_text_files_scanned": 65,
+    "png_files_metadata_inspected": 1,
+    "excluded": [
+      ".git internals",
+      "checksum manifest derived from already-scanned payload"
+    ]
+  },
+  "checks": [
+    "GitHub/OpenAI-like/AWS/Slack credentials",
+    "private-key headers and bearer authorization",
+    "email addresses and phone-like numbers",
+    "Chinese resident-ID-like strings",
+    "local user-home, workspace-root, and Windows profile paths",
+    "credential assignments",
+    "request/trace identifier keys",
+    "PNG embedded text metadata"
+  ],
+  "intentional_public_disclosures": [
+    {
+      "name": "Chengyu Song",
+      "name_zh": "宋承豫",
+      "github": "origami3521905038-hash",
+      "purpose": "public author attribution"
+    },
+    {
+      "name": "Shuyang Xu",
+      "name_zh": "徐舒洋",
+      "github": "dsb-xsy",
+      "purpose": "public author attribution"
+    },
+    {
+      "purpose": "academic provenance",
+      "value": "Shanghai International Studies University"
+    },
+    {
+      "purpose": "historical experiment provenance",
+      "value": "model, family, provider, and tier labels recorded in model_configs.json"
+    },
+    {
+      "purpose": "stable public joins",
+      "value": "opaque source_answer_id values and deterministic response_id values"
+    },
+    {
+      "purpose": "project attribution",
+      "value": "public GitHub handles of the two authors"
+    }
+  ],
+  "excluded_internal_material": [
+    "API credentials and authorization headers",
+    "request, retry, and trace logs",
+    "raw judge votes and judge assignment maps",
+    "anonymous-to-identity mappings",
+    "local server paths",
+    "classroom recordings, forum files, and manuscript working folders"
+  ],
+  "limitations": [
+    "Pattern scanning supports, but does not replace, human review of intentional disclosures.",
+    "Opaque random identifiers and public model/provider names are expected research metadata, not personal data.",
+    "Binary PNG files are inspected for embedded text metadata rather than OCRed."
+  ],
+  "summary_by_pattern": {
+    "aws_access_key": {
+      "count": 0
+    },
+    "bearer_header": {
+      "count": 0
+    },
+    "china_mobile": {
+      "count": 0
+    },
+    "china_resident_id": {
+      "count": 0
+    },
+    "credential_assignment": {
+      "count": 0
+    },
+    "e164_phone_like": {
+      "count": 0
+    },
+    "email_address": {
+      "count": 0
+    },
+    "github_token": {
+      "count": 0
+    },
+    "local_home_path": {
+      "count": 0
+    },
+    "local_users_path": {
+      "count": 0
+    },
+    "openai_like_key": {
+      "count": 0
+    },
+    "private_key_header": {
+      "count": 0
+    },
+    "request_identifier_key": {
+      "count": 0
+    },
+    "slack_token": {
+      "count": 0
+    },
+    "windows_user_path": {
+      "count": 0
+    },
+    "workspace_path": {
+      "count": 0
+    }
+  },
+  "findings": [],
+  "result": "pass"
+}

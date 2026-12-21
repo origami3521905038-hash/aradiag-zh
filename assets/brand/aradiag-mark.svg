@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">AraDiag folded diagnostic star mark</title>
+  <desc id="desc">An original eight-point folded star with an open center, representing linguistic structure, diagnosis, and iterative release.</desc>
+  <rect width="512" height="512" rx="112" fill="#071A21"/>
+  <g transform="translate(6 6)">
+    <polygon points="250,20 290.2,153 412.6,87.4 347,209.8 480,250 347,290.2 412.6,412.6 290.2,347 250,480 209.8,347 87.4,412.6 153,290.2 20,250 153,209.8 87.4,87.4 209.8,153" fill="#0E7C7B"/>
+    <polygon points="250,20 290.2,153 250,250 209.8,153" fill="#F2B544"/>
+    <polygon points="480,250 347,290.2 250,250 347,209.8" fill="#F2B544"/>
+    <polygon points="250,480 209.8,347 250,250 290.2,347" fill="#F2B544"/>
+    <polygon points="20,250 153,209.8 250,250 153,290.2" fill="#F2B544"/>
+    <polygon points="412.6,87.4 347,209.8 250,250 290.2,153" fill="#6FD3C7" opacity=".74"/>
+    <polygon points="412.6,412.6 290.2,347 250,250 347,290.2" fill="#6FD3C7" opacity=".74"/>
+    <polygon points="87.4,412.6 153,290.2 250,250 209.8,347" fill="#6FD3C7" opacity=".74"/>
+    <polygon points="87.4,87.4 209.8,153 250,250 153,209.8" fill="#6FD3C7" opacity=".74"/>
+    <rect x="194" y="194" width="112" height="112" rx="24" transform="rotate(45 250 250)" fill="#071A21"/>
+    <circle cx="250" cy="250" r="29" fill="#F6F0E4"/>
+    <path d="M250 229v42M229 250h42" stroke="#071A21" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

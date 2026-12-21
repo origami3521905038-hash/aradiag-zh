@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/origami3521905038-hash/aradiag-zh/releases/v0.1.0-seed35/schemas/score.schema.json",
+  "title": "AraDiag-Zh Seed-35 derived score",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "response_id",
+    "source_answer_id",
+    "item_id",
+    "model_id",
+    "family_id",
+    "tier_id",
+    "strict_status",
+    "strict_scored",
+    "strict_item_score",
+    "strict_unified_0_2",
+    "sensitivity",
+    "score_origin"
+  ],
+  "properties": {
+    "response_id": { "type": "string" },
+    "source_answer_id": { "type": "string" },
+    "item_id": { "type": "string" },
+    "model_id": { "type": "string" },
+    "family_id": { "type": "string" },
+    "tier_id": { "type": "string" },
+    "strict_status": { "type": "string" },
+    "strict_scored": { "type": "boolean" },
+    "strict_item_score": { "type": ["number", "null"] },
+    "strict_unified_0_2": { "type": ["number", "null"], "minimum": 0, "maximum": 2 },
+    "sensitivity": {
+      "type": "object",
+      "required": [
+        "A_worst_case",
+        "B_best_case",
+        "C_available_votes_only",
+        "D_grok_merged_relaxed"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["score", "max"],
+        "properties": {
+          "score": { "type": ["number", "null"] },
+          "max": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "score_origin": { "const": "derived_machine_judgment_not_gold_label" }
+  }
+}
